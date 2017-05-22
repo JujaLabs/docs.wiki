@@ -1,4 +1,4 @@
-[Видео](https://www.youtube.com/watch?v=MwGdOBXonGc&feature=youtu.be)
+[Видео](https://youtu.be/MwGdOBXonGc)
 
 * @nikolay.horushko писал ТЗ по связке "командная работа"(обсуждали кто должен ставить джуджики и как это должно происходить).
 * @petr.kramar сделал задачи по ui, тесты на userservice.
