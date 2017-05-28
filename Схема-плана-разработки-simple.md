@@ -1,1 +1,1 @@
-![](http://pixs.ru/showimage/1png_6301966_26333568.png)
+![](http://i.piccy.info/i9/04c72fc55fb3a8e6afd266d5b33f1714/1495968356/54839/1149429/1.png)
