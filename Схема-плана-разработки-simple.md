@@ -1,0 +1,1 @@
+![](http://pixs.ru/showimage/1png_6301966_26333568.png)
