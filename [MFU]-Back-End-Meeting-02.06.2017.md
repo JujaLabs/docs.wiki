@@ -1,0 +1,1 @@
+[Видео](https://youtu.be/6xzSDG-XdA8)
