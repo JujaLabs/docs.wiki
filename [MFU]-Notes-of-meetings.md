@@ -11,6 +11,8 @@
 * [Meeting 09.06.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Back-End-Meeting-2017.06.09)
 * [Meeting 13.06.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Back-End-Meeting-2017.06.13)
 * [Meeting 16.06.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Back-End-Meeting-2017.06.16)
+* [Meeting 20.06.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Back-End-Meeting-2017.06.20)
+* [Meeting 23.06.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Back-End-Meeting-2017.06.23)
 
 ## Front-End
 * first
