@@ -1,5 +1,8 @@
 # List meetings 
 
+## Introduction 
+[Introduction 27.06.2017](https://www.youtube.com/watch?v=BfAeMjAcDow&feature=youtu.be)
+
 ## Back-End
 * [Meeting 10.05.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Back-End-Meeting-2017.05.10)
 * [Meeting 16.05.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Back-End-Meeting-2017.05.16)
