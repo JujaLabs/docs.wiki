@@ -1,3 +1,5 @@
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QfJnsFB6AOM/0.jpg)](https://www.youtube.com/watch?v=QfJnsFB6AOM)
+
 ### Организационные моменты
 * делимся на подкоманды с лидами
 * одна подкоманда - один микросервис
