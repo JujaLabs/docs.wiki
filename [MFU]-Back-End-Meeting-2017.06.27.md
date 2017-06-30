@@ -1,3 +1,5 @@
+
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/tRFPSiBi7wo/0.jpg)](https://www.youtube.com/watch?v=tRFPSiBi7wo)
 ### Организационные моменты
 * использовать английский язык в переписке на гитхабе;
 * обязательно отвечать на комментарии после ревью ("Done", "Resolved");
