@@ -9,7 +9,7 @@
 * Пример работы на основе команды /thanks геймификации
 * Сущность SlackParsedCommand
 * Берем в работу первые 3 таски:
-* * реализовать RestUserRepository - Дима Рой
-* * реализовать SlackNameHandlerService - Дима Solykk
-* * реализовать SlackParsedCommand - Константин
+  * реализовать RestUserRepository - Дима Рой
+  * реализовать SlackNameHandlerService - Дима Solykk
+  * реализовать SlackParsedCommand - Константин
 * Взять на заметку!-  есть момент - Slack ожидает ответ от нашего сервиса в течение 3 секунд, после этого обрывает коннект. Пока есть предложенное решение - двойной ответ.
