@@ -1,4 +1,4 @@
-[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/QfJnsFB6AOM/0.jpg)](https://drive.google.com/file/d/0B2nTTfNlliX8d2VMc1RkQWJiTTg/view)
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/F0v_eryWgPo/0.jpg)](https://www.youtube.com/watch?v=F0v_eryWgPo)
 
 ### Организационные моменты
 * Главная задача SlackBot:
