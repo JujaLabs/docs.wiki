@@ -1,4 +1,4 @@
-### Обсуждаемые вопросы
+### Discussed issues
 * 'Teams' specification review:
 * Testing with 'Mockito.verify' discussion:
 * Testing Name Convention discussion;
