@@ -23,5 +23,6 @@
 * [Meeting 30.06.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Back-End-Meeting-2017.06.30)
 * [Meeting 04.07.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Keepers_Slack_Bot-Meeting-2017.07.04)
 * [Meeting 07.07.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Back-End-Meeting-2017.07.07)
+* [Meeting 11.07.2017 (Teams)](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-Back-End-Meeting-(Teams)-2017.07.11)
 ## Front-End
 * first
