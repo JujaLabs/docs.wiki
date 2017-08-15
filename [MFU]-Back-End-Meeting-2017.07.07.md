@@ -1,3 +1,5 @@
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/b_J2_oQ5yYU/0.jpg)](https://www.youtube.com/watch?v=b_J2_oQ5yYU)
+
 ### Обсуждаемые вопросы
 * Cron в микросервисе Gamification подключить как спринговый шедулер.
 * Предложение добавить функционал в Gamification-slackbot: getPoints(@slackname) - получить количество джуджиков по чьему-то слакнейму и getPoints() - без параметра - получить количество своих джуджиков.
