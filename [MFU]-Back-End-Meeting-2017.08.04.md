@@ -1,3 +1,5 @@
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/SyFxpA-o0KY/0.jpg)](https://www.youtube.com/watch?v=SyFxpA-o0KY)
+
 На встрече обсудили:
 * Области видимости методов
    * public для методов между лейерами
