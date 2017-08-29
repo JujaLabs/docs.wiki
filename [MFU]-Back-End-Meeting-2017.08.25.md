@@ -1,3 +1,5 @@
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/oMMLxo8U20E/0.jpg)](https://www.youtube.com/watch?v=oMMLxo8U20E)
+
 Обсудили:
 * Новый релиз сервисов в ближайшее время
 * Правила оформления Pull Request
