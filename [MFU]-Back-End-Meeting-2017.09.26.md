@@ -1,3 +1,5 @@
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/DN5N_zdi90o/0.jpg)](https://www.youtube.com/watch?v=DN5N_zdi90o)
+
 * Ручной деплоймент - зло!
 * Добавлен докер для каждого репозитория.
 * Нужно добавить Load balancer (NGINX), затем UI.
