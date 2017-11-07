@@ -83,6 +83,7 @@ In order of decreasing strength, assertions fall into the falling categories:
 17) Keep tests small and fast
 
 18) Write one test-condition per test method
+
         * Use 
 	public void testValidateZipCode1()
 	{
@@ -101,7 +102,8 @@ In order of decreasing strength, assertions fall into the falling categories:
 		boolean output = validateZipCode("    ");
 		assertFalse(output);
 	}
-       * Instead of
+     
+  * Instead of
 	public void testValidateZipCode()
 	{
     boolean output = validateZipCode(null);
