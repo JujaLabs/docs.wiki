@@ -1,10 +1,8 @@
 From
 
-http://www.kyleblaney.com/junit-best-practices/
-
-https://howtodoinjava.com/best-practices/unit-testing-best-practices-junit-reference-guide/
-
-http://junit.sourceforge.net/doc/faq/faq.htm
+* http://www.kyleblaney.com/junit-best-practices/
+* https://howtodoinjava.com/best-practices/unit-testing-best-practices-junit-reference-guide/
+* http://junit.sourceforge.net/doc/faq/faq.htm
 
 1) Use the strongest assertions possible
 In order of decreasing strength, assertions fall into the falling categories:
