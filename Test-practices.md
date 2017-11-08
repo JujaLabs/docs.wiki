@@ -37,24 +37,16 @@ In order of decreasing strength, assertions fall into the falling categories:
 	Proper naming helps code readers understand each test's purpose.
 
 6) Ensure that test classes exist in the same Java package as the production class under test
-	When in the same package as the production class being tested, test classes can use package-private classes and invoke package-private methods. It has been my experience that high-quality code bases make extensive use of package-private classes and methods to hide implementation details.
+	When in the same package as the production class being tested, test classes can use package-private classes and invoke package-private methods. 
 
 7) Ensure that test code is separated from production code
    The default folder structure in a Maven project does this - production code exists in the src/main/java folder and test code exists in the src/test/java folder. Even if you don't use Maven, put test code and production code in different folders.
 
 8) Do not initialize in a unit test class constructor; use an @Before method instead
 	If a failure occurs during a test class constructor, an AssertionFailedError occurs and the stack trace is not very informative; in particular, the stack trace does not include the original error's location. On the other hand, if a failure occurs during an @Before method, all details about the failure's location are available. See this article for details.
-
-	Some teams allow test class members to be initialized in a constructor when those members are of a simple type such as String, but I personally don't ever initialize test class members. Instead, I always do one of the following:
-
-    - Assign values to test class members in a method annotated with @Before (preferred).
-    - Assign simple values to private static final members in the test class.
-
 	JUnits lifecycle:
-
     - Create a different testclass instance for each test method
     - Repeat for each testclass instance: call setup + call the testmethod
-
 	
 9) Do not use static members in a test class
 	Static members make unit test methods dependent. Don't use them! Instead, strive to write test methods that are completely independent.	
@@ -64,7 +56,6 @@ In order of decreasing strength, assertions fall into the falling categories:
 	
 11) Do not use Thread.sleep in unit tests
 	When a unit test uses Thread.sleep it does not reliably indicate a problem in the production code. For example, such a test can fail because it is run on a machine that is slower than usual. Aim for unit tests that fail if and only if the production code is broken.
-
 	Rather than using Thread.sleep in a unit test, refactor the production code to allow the injection of a mock object that can simulate the success or failure of the potentially long-running operation that must normally be waited for.
 	
 12) Don't assume the order in which tests within a test case run
@@ -83,35 +74,3 @@ In order of decreasing strength, assertions fall into the falling categories:
 17) Keep tests small and fast
 
 18) Write one test-condition per test method
-
-        * Use 
-	public void testValidateZipCode1()
-	{
-		boolean output = validateZipCode(null);
-		assertFalse(output);
-	}
-
-	public void testValidateZipCode2()
-	{
-		boolean output = validateZipCode("");
-		assertFalse(output);
-	}
-
-	public void testValidateZipCode3()
-	{
-		boolean output = validateZipCode("    ");
-		assertFalse(output);
-	}
-     
-  * Instead of
-	public void testValidateZipCode()
-	{
-    boolean output = validateZipCode(null);
-    assertFalse(output);
-
-    boolean output = validateZipCode("");
-    assertFalse(output);
-
-    boolean output = validateZipCode("    ");
-    assertFalse(output);
-	}
