@@ -1,7 +1,7 @@
 
 1) **Keep tests small and fast**
 
-2) **Write one test-condition per unit test method**
+2) **Try to Write one test-condition per unit test method**
 
 3) **Use the strongest assertions possible**
 
