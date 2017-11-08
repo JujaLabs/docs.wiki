@@ -26,6 +26,7 @@ From
 	Remember that assertThat(actual, expected).
 	
 6) Use assertions with message in case of multiple assertions in one method
+
         For example, use assertEquals(message, expected, actual) in integration tests.
 7) Use exact matching when using a mocking framework
 
