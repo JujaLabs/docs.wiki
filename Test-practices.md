@@ -21,17 +21,21 @@ From
     - Use assertEquals(expectedCollection, classUnderTest.getCollection()) rather than asserting on the collection's size and each of the collection's members.
 
 5) Put assertion parameters in the proper order
+
 	For example, use assertEquals(expected, actual) rather than assertEquals(actual, expected.
 	Remember that assertThat(actual, expected).
 	
 6) Use assertions with message in case of multiple assertions in one method
+
         For example, use assertEquals(message, expected, actual) in integration tests.
 
 7) Use exact matching when using a mocking framework
+
 	For example, avoid using Mockito's methods that start with any; prefer configuring and verifying exact parameter values.	
 	
 8) Name unit tests using a convention that includes the method and condition being tested
-	Test methods' names within the test case should describe what they test:
+
+Test methods' names within the test case should describe what they test:
     - testLoggingEmptyMessage()
     - testLoggingNullMessage()
     - testLoggingWarningMessage()
