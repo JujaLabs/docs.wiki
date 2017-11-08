@@ -1,4 +1,3 @@
-TEST FAQ
 
 1) **Keep tests small and fast**
 
