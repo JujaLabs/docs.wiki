@@ -4,9 +4,12 @@
 * Docker - различные конфигурации Dev и Stage.
 * Slack - изменения API (https://api.slack.com/changelog/2017-09-the-one-about-usernames).
 * Новые возможные сервисы:
- - Useful links.
- - Code review
- - Spring config cloud
- - Slack archive
- - Notification
- - Activity
+     - Useful links.
+     - Code review
+     - Spring config cloud
+     - Slack archive
+     - Notification
+     - Slack Activity
+     - New LMS
+     - Github bot for sqlcmd
+     - Code battle
