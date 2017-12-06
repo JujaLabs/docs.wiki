@@ -1,3 +1,4 @@
+[![IMAGE ALT TEXT HERE](https://img.youtube.com/vi/kNsnEZg9hr0/0.jpg)](https://www.youtube.com/watch?v=kNsnEZg9hr0)
 
 * Обсуждение текущих задач и проблем
  * Gamification переведен на Gateway
