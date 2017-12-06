@@ -5,8 +5,8 @@
  * Swagger - как использовать, возможности
  * Именование пакетов в текущих сервисах. Переименовывать или нет? НЕТ
 * Новые сервисы. Выбрали два сервиса. Поделились на команды
-  * Useful links - Бен, Иван, Владимир, Вадим
-  * Slack archive - Валерий, Алексей, Вадим, Николай
+  * Useful links - [Бен](https://github.com/Benkoff), [Иван](https://github.com/ivshapovalov) ,[Владимир](https://github.com/Moses-odessa), [Вадим](https://github.com/billMeLater)
+  * Slack archive - [Валерий](https://github.com/val-fed), [Алексей](https://github.com/hamster4n), [Вадим](https://github.com/VadimDyachenko), [Николай](https://github.com/NikolayNN)
 * Определение задача на две недели:
   * Useful links
    * Сохранить ссылку
