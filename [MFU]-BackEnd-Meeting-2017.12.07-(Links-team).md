@@ -1,4 +1,4 @@
-[![IMAGE ALT TEXT HERE]()
+[![IMAGE ALT TEXT HERE](https://youtu.be/vnB8RK-DzbQ)
 
 * Обсуждение текущих планов
    * Junit4, Mongo 3.2 по возможности, Feign client, Lombok
