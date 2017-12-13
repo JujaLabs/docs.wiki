@@ -58,7 +58,7 @@
 
 11) **Do not initialize in a unit test class constructor; use an @Before method instead**
 
-	If a failure occurs during a test class constructor, an AssertionFailedError occurs and the stack trace is not very informative; in particular, the stack trace does not include the original error's location. On the other hand, if a failure occurs during an @Before method, all details about the failure's location are available. See this article for details.
+	If a failure occurs during a test class constructor, an AssertionFailedError occurs and the stack trace is not very informative; in particular, the stack trace does not include the original error's location. On the other hand, if a failure occurs during an @Before method, all details about the failure's location are available.
 	
 	JUnits lifecycle:
     - Create a different testclass instance for each test method
