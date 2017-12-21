@@ -53,6 +53,7 @@
 * [Meeting 07.12.2017 (Slack Archive team)](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-BackEnd-Meeting-2017.12.07-(Slack-Archive-team))
 * [Meeting 11.12.2017 (Slack Archive team)](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-BackEnd-Meeting-2017.12.11-(Slack-Archive-team))
 * [Meeting 11.12.2017 (Slack Archive team)](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-BackEnd-Meeting-2017.12.12)
+* [Meeting 21.12.2017 (Links team)](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-BackEnd-Meeting-2017.12.21-(Links-team))
 
 ## Front-End
 *  [Meeting 24.04.2017](https://github.com/JujaLabs/docs/wiki/%5BMFU%5D-FrontEnd-Meeting-2017.04.24)
